@@ -23,6 +23,12 @@ jobs:
             name: metamod_source
           - url: https://github.com/alliedmodders/sourcemod/releases/download/1.12.0.7251/sourcemod-1.12.0-git7251-windows.zip
             name: sourcemod
+          - url: https://www.amxmod.net/amxfiles/amxmod_2010.1/amxmod_2010.1_cs-en.zip
+            name: amx_base
+          - url: https://www.amxmod.net/amxfiles/amxmod_2010.1/amxmod_2010.1_won-patch.zip
+            name: amx_won_patch
+          - url: https://github.com/yapb/yapb/releases/download/4.4.957/yapb-4.4.957-windows.zip
+            name: yapb
     steps:
       - run: >
           curl ${{ matrix.file.url }}
@@ -49,6 +55,8 @@ jobs:
             zips: [metamod_source, sourcemod]
           - folder: csgo
             zips: [metamod_source, sourcemod]
+          - folder: cs15
+            zips: [amx_base, amx_won_patch, yapb]
     steps:
       - uses: actions/download-artifact@v4
         with:

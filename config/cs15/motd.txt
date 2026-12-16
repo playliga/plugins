@@ -1,0 +1,23 @@
+{{it.title}}
+
+{{it.subtitle}}
+
+{{@if(it.stage)}}
+{{it.stage}}
+{{/if}}
+
+------------------
+
+{{it.home.name}} ({{it.home.subtitle}})
+             vs
+{{it.away.name}} ({{it.away.subtitle}})
+
+-----------------
+
+{{@if(it.standings)}}
+{{@each(it.standings) => competitor, idx}}
+{{@if(competitor.team.name === it.home.name || competitor.team.name === it.away.name)}}*{{#else}} {{/if}}
+  {{idx + 1}}. {{competitor.team.name}}
+  {{competitor.win}} / {{competitor.loss}} / {{competitor.draw}} ({{competitor.win * 3 + competitor.draw}} PTS){{"\n"}}
+{{/each}}
+{{/if}}
