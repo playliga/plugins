@@ -8,7 +8,7 @@
 
 // constants
 #define PLUGIN_NAME                     "LIGA Esports Manager"
-#define PLUGIN_VERSION                  "2.9.11"
+#define PLUGIN_VERSION                  "2.10.0"
 #define PLUGIN_AUTHOR                   "LIGA Esports Manager"
 
 #define BUFFER_SIZE_XS                  31
